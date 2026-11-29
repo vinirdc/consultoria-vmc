@@ -1,4 +1,4 @@
-# VMC Consultoria em Leilões — site
+# VMC Consultoria para Leiloeiros — site
 
 Site estático (HTML + CSS), pronto para publicar. Não precisa instalar nada nem rodar build.
 
@@ -12,7 +12,7 @@ Abra o `index.html` no navegador (duplo clique).
 3. Cole o prompt abaixo, trocando o domínio:
 
 ```
-Este é o site estático da VMC Consultoria em Leilões (leia o CLAUDE.md).
+Este é o site estático da VMC Consultoria para Leiloeiros (leia o CLAUDE.md).
 O domínio é: meudominio.com.br
 
 1. Substitua SEU-DOMINIO.com.br pelo domínio real em index.html, robots.txt e sitemap.xml.
