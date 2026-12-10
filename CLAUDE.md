@@ -4,7 +4,7 @@ Landing page estática (HTML + CSS puro, sem build) da VMC Consultoria para Leil
 
 ## Estrutura
 - `index.html` — página inicial (apresentação), em português (pt-BR)
-- `planos/index.html` — página de planos e investimento (`/planos/`). Página separada: fala **apenas** dos custos de contratação; não misturar com o conteúdo da página inicial. Estilos inline + um `<style>` no `<head>`; FAQ com `<details>` (sem JavaScript). Usa caminhos a partir da raiz (`/assets/...`, `/`), que só funcionam no domínio próprio.
+- `planos/index.html` — página de planos e investimento (`/planos/`). Página separada e **não listada**: acessada só pelo link enviado ao cliente — não aparece no menu da página inicial, não está no `sitemap.xml` e tem `noindex` (fora do Google). Fala **apenas** dos custos de contratação; não misturar com o conteúdo da página inicial. Estilos inline + um `<style>` no `<head>`; FAQ com `<details>` (sem JavaScript). Usa caminhos a partir da raiz (`/assets/...`, `/`), que só funcionam no domínio próprio.
 - `CNAME` — domínio do GitHub Pages. **Nunca apagar.**
 - `assets/css/styles.css` — todos os estilos (variáveis de cor em `:root`). Ao alterar o CSS, aumentar o `?v=N` do link no `index.html` para furar o cache dos navegadores
 - `assets/img/` — foto em dois formatos (`vinicius-vale.webp`, carregado primeiro, e `vinicius-vale.jpg`, reserva) e favicon. Ao trocar a foto, substituir **os dois** arquivos e aumentar o `?v=N` do `<source>` e do `<img>` no `index.html`
@@ -28,6 +28,7 @@ Landing page estática (HTML + CSS puro, sem build) da VMC Consultoria para Leil
 - Módulo 3 Marketing & Tráfego de Lotes: R$ 3.000/mês
 - Plano VMC Full Fixo: R$ 6.500/mês + setup R$ 1.500, 0% de comissão, fidelidade 6 meses
 - Plano VMC Parceiro: R$ 3.500/mês + 20% da comissão líquida, setup isento, fidelidade 12 meses
+- Comparativo CLT (`#comparativo`, antes do FAQ): 3 analistas plenos — Suporte e Sistemas R$ 8.643,00, Catálogo/Foto/Vídeo R$ 7.154,40, Marketing e Tráfego R$ 9.139,20 = R$ 24.936,60/mês. Comparado ao Full Fixo (R$ 6.500): economia R$ 18.436,60/mês (74%). **Se algum preço mudar, recalcular a economia e o %.**
 
 ## Como adicionar páginas ou arquivos
 Copiar **só** a pasta/arquivo novo para dentro do repositório — nunca uma cópia inteira do site por cima (isso já apagou o `CNAME` e desfez alterações uma vez). Antes do commit, conferir no GitHub Desktop que só aparecem os arquivos esperados.
