@@ -28,7 +28,8 @@ Landing page estática (HTML + CSS puro, sem build) da VMC Consultoria para Leil
 - Módulo 3 Marketing & Tráfego de Lotes: R$ 3.000/mês, até 30 leilões por mês; excedente proporcional = R$ 3.000 ÷ 30 = R$ 100,00 por leilão adicional
 - Se o valor de um módulo mudar, recalcular o excedente (valor ÷ 30).
 - Plano VMC Full Fixo: R$ 6.500/mês + setup R$ 1.500, 0% de comissão, fidelidade 6 meses
-- Plano VMC Parceiro: R$ 3.500/mês + 20% da comissão líquida, setup isento, fidelidade 12 meses
+- Plano VMC Parceiro: R$ 3.500/mês + 20% da comissão líquida, setup R$ 1.000 (único, na entrada — não existe "taxa de adesão" separada), fidelidade 12 meses
+- Não mencionar "cobertura de férias" como vantagem: o contrato da VMC não promete ausência de férias.
 - Comparativo CLT (`#comparativo`, antes do FAQ): 3 analistas plenos — Suporte e Sistemas R$ 8.643,00, Catálogo/Foto/Vídeo R$ 7.154,40, Marketing e Tráfego R$ 9.139,20 = R$ 24.936,60/mês. Comparado ao Full Fixo (R$ 6.500): economia R$ 18.436,60/mês (74%). **Se algum preço mudar, recalcular a economia e o %.**
 
 ## Como adicionar páginas ou arquivos
