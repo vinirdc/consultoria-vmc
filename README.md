@@ -1,29 +1,46 @@
-# VMC Consultoria para Leiloeiros — site
+# VMC Consultoria em Leilões — site (consultoriavmc.com.br)
 
 Site estático (HTML + CSS), pronto para publicar. Não precisa instalar nada nem rodar build.
 
+## Páginas
+| URL | Arquivo |
+|-----|---------|
+| `consultoriavmc.com.br/` | `index.html` — apresentação da consultoria |
+| `consultoriavmc.com.br/planos` | `planos/index.html` — planos e investimento |
+
+As duas páginas se ligam pelo menu: "Planos" na página inicial e "Conheça a consultoria" na página de planos.
+
 ## Ver no computador
-Abra o `index.html` no navegador (duplo clique).
+Como a página de planos usa caminhos a partir da raiz (`/assets/...`), abra com um servidor local:
+
+```
+npx serve .
+```
+
+e acesse `http://localhost:3000` e `http://localhost:3000/planos`.
 
 ## Publicar com o Claude Code
 
 1. Descompacte esta pasta no seu computador (ex.: `C:\Projetos\vmc-site`).
 2. Abra o terminal nessa pasta e rode `claude`.
-3. Cole o prompt abaixo, trocando o domínio:
+3. Cole o prompt abaixo:
 
 ```
-Este é o site estático da VMC Consultoria para Leiloeiros (leia o CLAUDE.md).
-O domínio é: meudominio.com.br
+Este é o site estático da VMC Consultoria em Leilões (leia o CLAUDE.md).
+O domínio é consultoriavmc.com.br e ele tem duas páginas: / e /planos.
 
-1. Substitua SEU-DOMINIO.com.br pelo domínio real em index.html, robots.txt e sitemap.xml.
-2. Inicialize um repositório git, faça o primeiro commit e crie um repositório
+1. Inicialize um repositório git, faça o primeiro commit, crie um repositório
    privado no meu GitHub chamado vmc-site (use o gh CLI) e faça o push.
-3. Publique na Vercel (use a Vercel CLI: npx vercel --prod), como site estático, sem build.
-4. Adicione o domínio e o www ao projeto na Vercel e me diga exatamente quais
-   registros DNS (tipo, nome e valor) eu preciso criar no painel onde o domínio foi registrado.
+2. Publique na Vercel (npx vercel --prod) como site estático, sem build.
+   Confirme que /planos e /planos/ abrem a página planos/index.html.
+3. Adicione consultoriavmc.com.br e www.consultoriavmc.com.br ao projeto na Vercel,
+   com o www redirecionando para o domínio sem www.
+4. Me diga exatamente quais registros DNS (tipo, nome e valor) eu preciso criar no Registro.br.
 ```
 
-## Apontar o domínio (DNS)
+Se o site já estiver publicado, peça só: "atualize o deploy na Vercel com a nova página /planos".
+
+## Apontar o domínio (DNS no Registro.br)
 A Vercel mostra os registros exatos depois que você adiciona o domínio. Normalmente são:
 
 | Tipo  | Nome | Valor |
@@ -31,9 +48,8 @@ A Vercel mostra os registros exatos depois que você adiciona o domínio. Normal
 | A     | @    | 76.76.21.21 |
 | CNAME | www  | cname.vercel-dns.com |
 
-Se o domínio for `.com.br`, esses registros são criados no **Registro.br** (Painel › seu domínio › DNS › Editar zona). A propagação pode levar de alguns minutos a algumas horas. O HTTPS é ativado automaticamente pela Vercel.
+No Registro.br: Painel › consultoriavmc.com.br › DNS › Editar zona. A propagação leva de minutos a algumas horas, e o HTTPS é ativado automaticamente pela Vercel.
 
 ## Antes de publicar
-- [ ] Trocar `SEU-DOMINIO.com.br` pelo domínio real
-- [ ] Conferir telefone, e-mail e LinkedIn na seção de contato
-- [ ] (Opcional) Criar um e-mail no próprio domínio, ex.: contato@meudominio.com.br
+- [ ] Abrir as duas páginas no `npx serve .` e conferir no celular
+- [ ] Conferir telefone, e-mail, LinkedIn e preços
